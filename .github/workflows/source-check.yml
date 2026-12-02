@@ -1,0 +1,65 @@
+name: Source and build checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+
+jobs:
+  source:
+    name: Source (${{ matrix.os }})
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Verify source baseline and Python syntax
+        shell: python
+        run: |
+          import ast
+          import hashlib
+          import json
+          from pathlib import Path
+          baseline = json.loads(Path("SOURCE_BASELINE.json").read_text(encoding="utf-8"))
+          expected = {row["file"]: row["sha256"] for row in baseline["sources"]}
+          actual = {p.as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                    for p in Path("src").rglob("*") if p.is_file()}
+          assert actual == expected, "Production source differs from v0.21 baseline"
+          for path in Path("tools").glob("*.py"):
+              ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+          print(f"Verified {len(actual)} production files and Python syntax")
+      - name: Verify mode layouts
+        run: python tools/generate_layouts.py
+
+  build:
+    name: Android build (Linux x86_64)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install ARM64 compiler and Android tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y gcc-aarch64-linux-gnu libc6-dev-arm64-cross
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
+      - name: Build and verify APK
+        run: python tools/build.py --sdk "$ANDROID_HOME"
+      - name: Print build log on failure
+        if: failure()
+        run: cat build/portable/build.log 2>/dev/null || true

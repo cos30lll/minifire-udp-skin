@@ -1,0 +1,31 @@
+# 构建缓存、产物和本地密钥
+/build/
+/dist/
+/.local/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.apk
+*.idsig
+*.dex
+*.class
+*.jar
+__pycache__/
+*.py[cod]
+
+# 运行数据与个人凭据
+*.pcap
+*.pcapng
+*.log
+.env
+.env.*
+local.properties
+secrets.*
+
+# IDE与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,162 @@
+[
+  {
+    "mode": 1,
+    "target": "0x2783c6c",
+    "components": [
+      "Package",
+      "LobbyData",
+      "VehicleData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 2,
+    "target": "0x2783e20",
+    "components": [
+      "Package",
+      "PvPData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 3,
+    "target": "0x2783f90",
+    "components": [
+      "GreatBattlefield",
+      "BattleRoyaleData",
+      "VehicleData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 4,
+    "target": "0x2783f34",
+    "components": [
+      "Package",
+      "OccupyData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 5,
+    "target": "0x2783d74",
+    "components": [
+      "Package",
+      "ArsenalData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 6,
+    "target": "0x2783e7c",
+    "components": [
+      "Package",
+      "AnnihilationData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 7,
+    "target": "0x2784008",
+    "components": [
+      "Package",
+      "SavageData",
+      "CommonSavage"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 8,
+    "target": "0x2784084",
+    "components": [
+      "Package",
+      "SingleBattleData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 9,
+    "target": "0x27841d4",
+    "components": [
+      "Package",
+      "BlastingData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 10,
+    "target": "0x2784178",
+    "components": [
+      "Package",
+      "BossArenaData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 11,
+    "target": "0x2783d18",
+    "components": [
+      "Package",
+      "GreatHeroData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 12,
+    "target": "0x2783ed8",
+    "components": [
+      "Package",
+      "HideSeekData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 13,
+    "target": "0x2784248",
+    "components": [],
+    "excluded": false
+  },
+  {
+    "mode": 14,
+    "target": "0x2783dd0",
+    "components": [
+      "GreatBattlefield",
+      "TeamAssault",
+      "VehicleData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 15,
+    "target": "0x2783cc8",
+    "components": [
+      "GreatBattlefield",
+      "BRSavage",
+      "CommonSavage"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 16,
+    "target": "0x27840e0",
+    "components": [
+      "GoldRushData"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 17,
+    "target": "0x2784120",
+    "components": [
+      "Package",
+      "BreakThrough"
+    ],
+    "excluded": false
+  },
+  {
+    "mode": 18,
+    "target": "0x2784308",
+    "components": [],
+    "excluded": true
+  }
+]

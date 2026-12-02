@@ -1,0 +1,134 @@
+{
+  "version": "0.21-skin",
+  "versionCode": 21,
+  "sourceIdentity": "v0.21-skin 生产源码",
+  "apk": {
+    "file": "minifire-udp-skin-v0.21-original.apk",
+    "sha256": "bad13c73fedc93bdfe9a5aa8133d588f48762b0ac7f17e357a09d0fe550532d3",
+    "bytes": 410353
+  },
+  "nativeAssetSha256": "a7258948f307a7e5aea924d1df8773693be5832a5466a11673c047b417725662",
+  "sources": [
+    {
+      "file": "src/app/src/main/AndroidManifest.xml",
+      "sha256": "543f8c23f709f53049a332ae1967dffd40859bc68f1e8db1c740eefb8c4852bc"
+    },
+    {
+      "file": "src/app/src/main/assets/avatar-layouts.tsv",
+      "sha256": "164a75c1053199f0df15c79b8096b6c46a83212fd6f5b9f129a12dde28c3f314"
+    },
+    {
+      "file": "src/app/src/main/assets/avatar-presets.tsv",
+      "sha256": "c30aec0bb0695d41b9d8d210f5c28ba372d5b8ef2e34f0e1bcfc8a22cf0fe472"
+    },
+    {
+      "file": "src/app/src/main/assets/gun-catalog.tsv",
+      "sha256": "0940b710299c18d01b7ffdef8740ea2f425bc80c9b2f94851b36897d2f520647"
+    },
+    {
+      "file": "src/app/src/main/assets/weapon-parts.tsv",
+      "sha256": "7bc34481a2ccb05420e4222b3c21dfcaf03217ea011e8d75c3111b8afe27d902"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/AceRequestEditor.java",
+      "sha256": "d31cb98227d0489b9ead3c0403d113860a534f343a2f6b6415941344151707ec"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/AvatarLayouts.java",
+      "sha256": "b46d0a394379a1637cb0c95950c9c4e098c06cc031a5c9f773baf9a9425d79f9"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/ColdStartState.java",
+      "sha256": "8b17a2be3df3282ca83f3b66d3dd29a13072659a20c870ecada8a1eaff319f6b"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/DamageCodec.java",
+      "sha256": "cda96df830dc66ced9eeea7bb995dcb30cfcb70e702f3ada46eb1efc5af51b1e"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/Data2Codec.java",
+      "sha256": "eecf7696bd8dea9b83c8d929b2664a0b4606bdcabe3de92337ffc2daaaa5e4d2"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/GunCatalog.java",
+      "sha256": "e59f94757e4d5989284c587a12de93cea596dfa461efdef10e7a9967ed2a8711"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/HitEngine.java",
+      "sha256": "04dd07abbbdce425cd59b066d2291c23e4c5bb7b42f63fc5872bc38ba7c3408f"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/InboundRequestStream.java",
+      "sha256": "f40b1d3052c8e0ffc594f5e43ecd2d4bc766b75bea0292b2c0b4d347ab3b383e"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/InboundSkinReorder.java",
+      "sha256": "8aaaee19235ee5ce026431f2e85ea2779efbcf1b8f4274462fb109bdc1de6291"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/MainActivity.java",
+      "sha256": "2c09b3362388b56b9eaabb20c2eba2fc05ef3683c3da90ee697a7ee72fc47b7e"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/PacketEngine.java",
+      "sha256": "73f5a05840555e3e806f22334fa12b985f4d902e2240de70f93ef4adafec2282"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/PlayerRoster.java",
+      "sha256": "c325641a3c8a1188a6a20b9bd55c7787075afb65a87507b785d2cc789292bcb1"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/ReliableEditor.java",
+      "sha256": "777010761f190abe56f769db9580ff25e72325df316c7081a9a83404a73969fc"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/ReliableObserver.java",
+      "sha256": "a68442381e0d12ad2bf151024bf9ad7a36e86bc899ff72e9ac883767759ac964"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/RootService.java",
+      "sha256": "df50180db9a0198a0c5bfbd215f02d6807008e59c3c330a3a077e342fc6420cb"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/RosterDeltaReader.java",
+      "sha256": "45cd35810cd6e0344fc049f3a7f6de39824341410ac20282c6dc33777ede8121"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/ServerDamageTrace.java",
+      "sha256": "c428100f182120798942170ae6d6db7bc238658e403f388c6785df1b164f78b5"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/SkinCatalog.java",
+      "sha256": "6b716165b8a18e07d55f47675f9c555ce131048c4867771e7b22c6ece9f3d03f"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/SkinEditor.java",
+      "sha256": "0724334959c24dc2ae7c6a0480b85f27f51d2838ebebd478f491185c9001db2d"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/UtpCodec.java",
+      "sha256": "0e9dcfa3a24019cab930bf4b8cd45f8b557d4a00f15792caa638f994f9a6190c"
+    },
+    {
+      "file": "src/app/src/main/java/local/minifire/root/WeaponParts.java",
+      "sha256": "814faa159c3d2f3e6dfe5621296091f22818419465192e813fd8f3abd6a7da74"
+    },
+    {
+      "file": "src/native/RootUdp.c",
+      "sha256": "2d845fd47692316324ff2df2aeb9074e586323d9d57c7e3789bf89c25789a0b9"
+    }
+  ],
+  "userAcceptance": {
+    "date": "2026-12-02",
+    "statement": "人物 UDP 美化已完成实机验收",
+    "scope": "项目所有者确认人物美化生效，未逐项记录所有模式、人物和预设的覆盖率。"
+  },
+  "notIncluded": [
+    "原签名私钥",
+    "原始抓包及个人运行日志",
+    "游戏APK和游戏动态库",
+    "完整游戏SDK",
+    "旧版本及一次性源码迁移脚本",
+    "构建缓存和编译中间产物"
+  ]
+}

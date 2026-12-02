@@ -1,0 +1,10 @@
+* text=auto
+*.java text eol=lf
+*.c text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.tsv text eol=lf
+*.yml text eol=lf
+LICENSE text eol=lf
