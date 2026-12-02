@@ -25,9 +25,21 @@ v0.20 已实现人物美化，但部分人物未覆盖。v0.21 针对外观字�
 
 - 27 份生产文件与 [SOURCE_BASELINE.json](../SOURCE_BASELINE.json) 中的摘要一致，包含 21 份 Java、1 份 C、Manifest 和 4 份 TSV。
 - 18 种模式布局可由静态记录重新生成，与运行时 TSV 逐字节一致。
-- 两个 Python 工具语法检查通过。
+- 两个 Python 工具语法检查通过，文档本地链接有效。
+- 匿名克隆正常，公开仓库的源码树和本地提交一致。
 
 原 APK 的 SHA-256 为 `bad13c73fedc93bdfe9a5aa8133d588f48762b0ac7f17e357a09d0fe550532d3`，大小 410,353 字节；后端摘要为 `a7258948f307a7e5aea924d1df8773693be5832a5466a11673c047b417725662`。本次发布源码，原 APK 不作为仓库附件。
+
+## 自动构建
+
+[2026-12-02 的 GitHub Actions 检查](https://github.com/cos30lll/minifire-udp-skin/actions/runs/46872577008)全部通过：
+
+| 环境 | 检查内容 |
+| --- | --- |
+| Windows、Linux | 27 份源码摘要、Python 语法、18 种模式布局一致性 |
+| Linux x86_64 | 从 C 源码交叉编译静态 ARM64 后端，编译 Java，生成 DEX，封装 APK 并验证签名 |
+
+构建使用 JDK 17、Android SDK 35 / Build Tools 35.0.0 和 `aarch64-linux-gnu-gcc`。生成的 APK 仅用于构建检查，未作为已验收成品发布，也未在设备上运行。
 
 ## 使用限制
 

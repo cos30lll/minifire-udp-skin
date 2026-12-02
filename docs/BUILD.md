@@ -11,7 +11,7 @@
 | 游戏包名 | `com.miniworldroyale.sparkgame` |
 | 应用包名 / 版本 | `local.minifire.root` / `0.21-skin`（versionCode 21） |
 
-协议针对固定游戏构建，样本指纹见[协议分析](PROTOCOL.md)。已有完整构建记录来自 Android 本机的 Ubuntu ARM64 环境；Windows / WSL 的验证情况见[测试记录](VALIDATION.md)。
+协议针对固定游戏构建，样本指纹见[协议分析](PROTOCOL.md)。已在 Android 本机 Ubuntu ARM64 和 GitHub Actions 的 Linux x86_64 环境完成构建；Windows 通过源码检查，WSL 未单独验证。结果见[测试记录](VALIDATION.md)。
 
 Ubuntu 环境可按以下方式准备：
 
