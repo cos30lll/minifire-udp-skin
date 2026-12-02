@@ -1,4 +1,4 @@
-# MiniFire UDP Skin
+# MiniFire UDP Skin [ECAPI 中转站](https://ecmod.zhake.win)的许愿编程完成。
 
 《迷你枪战精英》Android 版的 Root UDP 人物美化工具，基于 [MiniFire UDP](https://github.com/cos30lll/minifire-udp) 开发。通过 NFQUEUE 处理游戏的 IPv4 UDP 流量，替换本机收到的人物外观数据，提供 11 套预设，可选择仅自己或本机全部人物。
 
